@@ -1,0 +1,11 @@
+{
+  "name": "slowdown-express",
+  "version": "1.0.0",
+  "description": "Request throttling middleware for Express",
+  "type": "module",
+  "main": "./app.js",
+  "exports": "./app.js",
+  "engines": {
+    "node": ">=18"
+  }
+}
