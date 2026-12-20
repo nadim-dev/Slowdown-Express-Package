@@ -1,5 +1,9 @@
 # slowdown-http
 
+[![npm version](https://img.shields.io/npm/v/slowdown-express)](https://www.npmjs.com/package/slowdown-express)
+[![npm downloads](https://img.shields.io/npm/dm/slowdown-express)](https://www.npmjs.com/package/slowdown-express)
+[![License](https://img.shields.io/npm/l/slowdown-express)](LICENSE)
+
 A lightweight HTTP request throttling middleware for Express.js.
 
 `slowdown-http` helps control the execution speed of incoming HTTP requests by scheduling requests at configurable intervals. It maintains independent request schedules for different users or clients.
