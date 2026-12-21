@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/slowdown-express)](https://www.npmjs.com/package/slowdown-express)
 [![npm downloads](https://img.shields.io/npm/dm/slowdown-express)](https://www.npmjs.com/package/slowdown-express)
-[![License](https://img.shields.io/npm/l/slowdown-express)](LICENSE)
+[![License](https://img.shields.io/github/license/nadim-dev/Slowdown-Express-Package)](LICENSE)
 
 A lightweight HTTP request throttling middleware for Express.js.
 
