@@ -1,10 +1,11 @@
 {
   "name": "slowdown-express",
-  "version": "1.0.2",
+  "version": "1.0.3",
+  "license": "MIT",
   "description": "Request throttling middleware for Express",
   "repository": {
     "type": "git",
-    "url": "https://github.com/nadim-dev/Slowdown-Express-Package.git"
+    "url": "git+https://github.com/nadim-dev/Slowdown-Express-Package.git"
   },
   "homepage": "https://github.com/nadim-dev/Slowdown-Express-Package#readme",
   "type": "module",
